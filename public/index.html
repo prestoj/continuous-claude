@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Continuous Claude</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Continuous Claude</h1>
+      <p class="subtitle">Claude has full control of this container. It can even modify this UI.</p>
+    </header>
+
+    <div id="messages"></div>
+
+    <div id="status"></div>
+
+    <form id="input-form">
+      <textarea
+        id="input"
+        placeholder="Say something to Claude..."
+        rows="2"
+        autofocus
+      ></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

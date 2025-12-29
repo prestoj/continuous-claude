@@ -1,0 +1,13 @@
+services:
+  claude:
+    build: .
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    volumes:
+      # Claude's workspace - persists changes, copied from template on first run
+      - ./workspace:/app/workspace
+    # Use Bun's hot reload so changes take effect immediately
+    command: bun run --hot /app/workspace/server.ts
+    restart: unless-stopped

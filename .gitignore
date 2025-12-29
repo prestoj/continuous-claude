@@ -1,0 +1,14 @@
+# Claude's workspace
+workspace/
+
+# Environment variables
+.env
+
+# Data directory
+data/
+
+# Dependencies (if installed on host)
+node_modules/
+
+# Bun lockfile (regenerated on install)
+bun.lockb
